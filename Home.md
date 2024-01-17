@@ -1,0 +1,8 @@
+<br>
+<p align="center">
+  <img width="200" src="/../../../../wirelesscrafters/.github/blob/main/images/devices/lite_one/top.png" alt="liteone_top" />
+</p>
+<br>
+<p align="center">
+  <b>Example for Lite one model</b>
+</p>
