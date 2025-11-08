@@ -1,4 +1,13 @@
+<p style="text-align: right;font-style: italic;">Last update 2025 Nov 8</p>
+
 # Example code for control LED
+
+### Requirement
+| Library      | Version |
+| ----------- | ----------- |
+| Arduino IDE | 1.8.19 / 2.3.6 |
+| esp32   | 3.3.3 or more     |
+| Adafruit_NeoPixel | 1.12.0 or more |
 
 ### Pin reference
 ```txt
@@ -64,7 +73,7 @@ void loop() {
 ```
 
 <p align="center">
-  <b>Example control RUN LED</b><br><br>
-  <img width="200" src="https://raw.githubusercontent.com/wirelesscrafters/.github/main/images/devices/lite_one/Liteone_led_blink.gif" alt="runLED" />
+  <b>Example control LED</b><br><br>
+  <img width="200" src="https://raw.githubusercontent.com/wirelesscrafters/.github/main/images/devices/lite_one/Liteone_led_blink.gif" alt="controlLED" />
 </p>
 

@@ -1,4 +1,12 @@
-# Example code for control LED
+# Example code for control OLED display
+
+### Requirement
+| Library      | Version |
+| ----------- | ----------- |
+| Arduino IDE | 1.8.19 / 2.3.6 |
+| esp32   | 3.3.3 or more     |
+| Adafruit_GFX | 1.11.9 or more |
+| Adafruit_SSD1306 | 2.5.9 or more |
 
 ### Pin references
 ```txt
@@ -6,7 +14,7 @@ I2C1_SDA 8
 I2C1_SCL 9
 ```
 
-### Example code for show bitmap image on OLED display
+### Example code for print message on OLED display
 
 ```C++
 #include <Wire.h>
@@ -48,9 +56,11 @@ void loop() {
 ```
 
 <p align="center">
-  <b>Example control RUN LED</b><br><br>
-  <img width="200" src="https://raw.githubusercontent.com/wirelesscrafters/.github/main/images/devices/lite_one/Liteone_oled_print.png" alt="liteone_top" />
+  <b>Example print message on OLED display</b><br><br>
+  <img width="200" src="https://raw.githubusercontent.com/wirelesscrafters/.github/main/images/devices/lite_one/Liteone_oled_print.png" alt="display_message" />
 </p>
+
+<hr>
 
 ### Example code for show bitmap image on OLED display
 
@@ -157,7 +167,7 @@ void loop() {
 ```
 
 <p align="center">
-  <b>Example control RUN LED</b><br><br>
-  <img width="200" src="https://raw.githubusercontent.com/wirelesscrafters/.github/main/images/devices/lite_one/top.png" alt="liteone_top" />
+  <b>Example show bitmap image on OLED display</b><br><br>
+  <img width="200" src="https://raw.githubusercontent.com/wirelesscrafters/.github/main/images/devices/lite_one/top.png" alt="display_image" />
 </p>
 
