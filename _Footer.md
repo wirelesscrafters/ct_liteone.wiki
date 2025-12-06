@@ -1,3 +1,3 @@
 <p align="center">
-  <img width="200" src="https://raw.githubusercontent.com/wirelesscrafters/.github/main/images/devices/lite_one/arrow.png" alt="back_icon" />
+  <a href="https://github.com/wirelesscrafters/ct_liteone"><span style='font-size:100px;'>&#8592;</span></a>
 </p>
