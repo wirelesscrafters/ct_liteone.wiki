@@ -1,3 +1,5 @@
+<h6 align="right"><i>Last update 2025 Nov 8</i></h6>
+
 # Example code for control OLED display
 
 ### Requirement

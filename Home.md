@@ -23,7 +23,7 @@
     </tr>
     <tr>
         <td>Read event button</td>
-        <td> <a href="https://github.com/wirelesscrafters/ct_liteone">&#x279C;</a></td>
+        <td> <a href="https://github.com/wirelesscrafters/ct_liteone/wiki/Control-event-button-ArduinoIDE">&#x279C;</a></td>
     </tr>
     <tr>
         <td>Read analog input</td>
@@ -31,7 +31,7 @@
     </tr>
     <tr>
         <td>Read temperature/humidity</td>
-        <td> <a href="https://github.com/wirelesscrafters/ct_liteone">&#x279C;</a></td>
+        <td> <a href="https://github.com/wirelesscrafters/ct_liteone/wiki/Control-SHT40-ArduinoIDE">&#x279C;</a></td>
     </tr>
     <tr>
         <td>RS485 communication</td>
